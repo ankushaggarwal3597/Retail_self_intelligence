@@ -1,0 +1,53 @@
+{
+    "image_name": "img_1.jpg",
+    "total_products": 103,
+    "brands": {
+        "Other": 28,
+        "Sprite": 3,
+        "Fanta": 4,
+        "Coca-Cola": 8,
+        "Minute Maid": 9,
+        "Thumbs Up": 3,
+        "Mountain Dew": 4,
+        "Real": 3,
+        "Tropicana": 29,
+        "7UP": 3,
+        "Pepsi": 4,
+        "Dairy": 1,
+        "Cheetos": 1,
+        "Red Bull": 3
+    },
+    "share_of_shelf": {
+        "Other": 22.23,
+        "Sprite": 4.26,
+        "Fanta": 5.83,
+        "Coca-Cola": 10.98,
+        "Minute Maid": 14.56,
+        "Thumbs Up": 4.47,
+        "Mountain Dew": 4.85,
+        "Real": 3.73,
+        "Tropicana": 16.73,
+        "7UP": 3.62,
+        "Pepsi": 4.47,
+        "Dairy": 1.21,
+        "Cheetos": 0.11,
+        "Red Bull": 2.95
+    },
+    "ocr_labels": [
+        "40",
+        "250 m",
+        "NESCAFE",
+        "110",
+        "30",
+        "35",
+        "Noturol",
+        "Amul",
+        "Mixed Frult",
+        "Ko",
+        "75",
+        "Natural",
+        "Orange",
+        "NEScAFE",
+        "RedBull RedBul RedBul"
+    ]
+}

@@ -1,0 +1,38 @@
+{
+    "image_name": "img_2.jpg",
+    "total_products": 14,
+    "brands": {
+        "Lay's": 4,
+        "Other": 5,
+        "Pringles": 4,
+        "Tropicana": 1
+    },
+    "share_of_shelf": {
+        "Lay's": 46.2,
+        "Other": 10.67,
+        "Pringles": 28.83,
+        "Tropicana": 14.3
+    },
+    "ocr_labels": [
+        "KRUNCH",
+        "20",
+        "HIDEGSEEK\"",
+        "Choco Fills",
+        "30",
+        "KRUNCK",
+        "B10",
+        "FABI",
+        "EXTRA",
+        "112 9",
+        "Chocolate",
+        "Malkist)",
+        "10",
+        "OREO",
+        "MILANO",
+        "TiGER",
+        "CDark",
+        "Masola",
+        "DAAK VANTASY",
+        "10%"
+    ]
+}

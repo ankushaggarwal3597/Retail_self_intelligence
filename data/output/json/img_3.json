@@ -1,0 +1,39 @@
+{
+    "image_name": "img_3.jpg",
+    "total_products": 50,
+    "brands": {
+        "Dairy": 25,
+        "Minute Maid": 3,
+        "Tropicana": 2,
+        "Other": 19,
+        "Real": 1
+    },
+    "share_of_shelf": {
+        "Dairy": 59.56,
+        "Minute Maid": 4.93,
+        "Tropicana": 2.82,
+        "Other": 30.56,
+        "Real": 2.14
+    },
+    "ocr_labels": [
+        "MilkyMist",
+        "52",
+        "MilkYMist",
+        "Amul",
+        "55",
+        "PIZZA",
+        "58",
+        "cheese",
+        "CHEESE",
+        "140",
+        "85",
+        "MOZZARELLA",
+        "60",
+        "120",
+        "BUTTER",
+        "Lite",
+        "Milkytist",
+        "GantcL GIERRS",
+        "Cheese"
+    ]
+}
